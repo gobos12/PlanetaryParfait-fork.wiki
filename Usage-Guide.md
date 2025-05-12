@@ -1,3 +1,5 @@
+To toggle between Desktop and VR, update the "Select Build Type" dropdown to the appropriate build type in the Game Manager. 
+
 ## Desktop Controls
 * **Move:** WASD keys
 * **Rotate Camera:** Move mouse
